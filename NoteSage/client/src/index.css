@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Custom styling for the rich text editor */
+.ProseMirror p {
+  margin: 1em 0;
+}
+
+.ProseMirror:focus {
+  outline: none;
+}
+
+.dark .ProseMirror {
+  color: hsl(213 31% 91%);
+}
+
+.dark .ProseMirror p {
+  color: hsl(213 31% 91%);
+}
+
+.dark .ProseMirror ul,
+.dark .ProseMirror ol,
+.dark .ProseMirror li {
+  color: hsl(213 31% 91%);
+}
+
+/* Better cursor visibility in dark mode */
+.dark .ProseMirror-gapcursor:after {
+  border-top: 1px solid white;
+}
